@@ -1,0 +1,4 @@
+*.TIF
+*.tif
+__pycache__/
+.pytest_cache/
